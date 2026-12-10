@@ -1,0 +1,90 @@
+name: ZOOM Laptop Tracker (Anzoátegui)
+
+on:
+  schedule:
+    # Runs every 5 hours (UTC)
+    - cron: "0 */5 * * *"
+  workflow_dispatch:
+    inputs:
+      force_notify:
+        description: "Send a test notification even if there are no new events"
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: zoom-tracker
+  cancel-in-progress: false
+
+jobs:
+  track:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check ZOOM tracking page
+        id: check
+        env:
+          ZOOM_GUIA: "1317051431"
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          FORCE_NOTIFY: ${{ github.event.inputs.force_notify }}
+        run: |
+          ARGS="--state-file state.json --body-out /tmp/notification.md --github-output"
+          if [ "$FORCE_NOTIFY" = "true" ]; then
+            ARGS="$ARGS --force-notify"
+          fi
+          python3 track_zoom.py $ARGS
+
+      - name: Notify via GitHub Issue
+        if: steps.check.outputs.should_notify == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          ISSUE_TITLE: ${{ steps.check.outputs.issue_title }}
+          NEWLY_ARRIVED: ${{ steps.check.outputs.newly_arrived }}
+          REPO_OWNER: ${{ github.repository_owner }}
+        run: |
+          printf "\ncc @%s\n" "$REPO_OWNER" >> /tmp/notification.md
+
+          if [ "$NEWLY_ARRIVED" = "true" ]; then
+            gh issue create \
+              --title "$ISSUE_TITLE" \
+              --body-file /tmp/notification.md
+          else
+            EXISTING_ISSUE=$(gh issue list \
+              --state open \
+              --search "ZOOM #1317051431 Tracking Updates in:title" \
+              --json number \
+              --jq '.[0].number // empty')
+
+            if [ -n "$EXISTING_ISSUE" ]; then
+              gh issue comment "$EXISTING_ISSUE" --body-file /tmp/notification.md
+            else
+              gh issue create \
+                --title "ZOOM #1317051431 Tracking Updates" \
+                --body-file /tmp/notification.md
+            fi
+          fi
+
+      - name: Save updated state.json
+        if: steps.check.outputs.has_changes == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state.json
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update ZOOM tracking state [skip ci]"
+            git push
+          fi

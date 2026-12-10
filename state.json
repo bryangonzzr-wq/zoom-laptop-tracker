@@ -1,0 +1,98 @@
+{
+  "guia": "1317051431",
+  "url": "https://casilleros.zoom.red/tracking-de-envios-personas/?nro-guia=1317051431&tipo-consulta=1",
+  "checked_at_utc": "2026-12-10T20:40:20Z",
+  "summary": {
+    "N° DE GUÍA": "1317051431",
+    "N° DE REFERENCIA": "420331929361289677070803272481",
+    "FECHA DE CREACIÓN DEL ENVÍO": "01/12/2026",
+    "MONTO A COBRAR": "0,00",
+    "ORIGEN": "MIAMI",
+    "DESTINO": "BARCELONA",
+    "TIPO DE ENVÍO": "MERCANCIA"
+  },
+  "events": [
+    {
+      "num": 9,
+      "fecha": "08/12/26",
+      "hora": "16:11",
+      "estatus": "VALIJA LIBERADA DE ADUANA",
+      "ubicacion": "CARACAS",
+      "oficina": "ZOOM LA URBINA"
+    },
+    {
+      "num": 8,
+      "fecha": "08/12/26",
+      "hora": "09:55",
+      "estatus": "VALIJA RECIBIDA EN ADUANA",
+      "ubicacion": "CARACAS",
+      "oficina": "ZOOM LA URBINA"
+    },
+    {
+      "num": 7,
+      "fecha": "07/12/26",
+      "hora": "15:37",
+      "estatus": "TRANSITO PROGRAMADO",
+      "ubicacion": "CARACAS",
+      "oficina": "ZOOM LA URBINA"
+    },
+    {
+      "num": 6,
+      "fecha": "04/12/26",
+      "hora": "12:35",
+      "estatus": "TRANSITO PROGRAMADO",
+      "ubicacion": "CARACAS",
+      "oficina": "ZOOM LA URBINA"
+    },
+    {
+      "num": 5,
+      "fecha": "01/12/26",
+      "hora": "15:02",
+      "estatus": "TRANSITO PROGRAMADO",
+      "ubicacion": "MIAMI",
+      "oficina": "ZOOM MIAMI"
+    },
+    {
+      "num": 4,
+      "fecha": "01/12/26",
+      "hora": "15:02",
+      "estatus": "CIERRE DE VALIJA",
+      "ubicacion": "MIAMI",
+      "oficina": "ZOOM MIAMI"
+    },
+    {
+      "num": 3,
+      "fecha": "01/12/26",
+      "hora": "14:07",
+      "estatus": "EN ESPERA DE PAGO POR PARTE DEL CLIENTE",
+      "ubicacion": "MIAMI",
+      "oficina": "ZOOM MIAMI"
+    },
+    {
+      "num": 2,
+      "fecha": "01/12/26",
+      "hora": "14:07",
+      "estatus": "ENVIO PROCESADO EN ORIGEN",
+      "ubicacion": "MIAMI",
+      "oficina": "ZOOM MIAMI"
+    },
+    {
+      "num": 1,
+      "fecha": "01/12/26",
+      "hora": "14:07",
+      "estatus": "INGRESO AL ALMACEN DE ZOOM",
+      "ubicacion": "MIAMI",
+      "oficina": "ZOOM MIAMI"
+    }
+  ],
+  "latest_event": {
+    "num": 9,
+    "fecha": "08/12/26",
+    "hora": "16:11",
+    "estatus": "VALIJA LIBERADA DE ADUANA",
+    "ubicacion": "CARACAS",
+    "oficina": "ZOOM LA URBINA"
+  },
+  "arrived_anzoategui": false,
+  "arrived_events": []
+}
