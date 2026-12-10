@@ -533,8 +533,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--interval-hours",
         type=float,
-        default=5.0,
-        help="Hours between checks when using --watch (default: 5).",
+        default=1.0,
+        help="Hours between checks when using --watch (default: 1).",
     )
     return parser.parse_args()
 

@@ -3,15 +3,15 @@
 Automated tracker for ZOOM Casilleros guide `1317051431` (`MIAMI` -> `BARCELONA`, Anzoátegui).
 
 - **Zero pip dependencies** (uses Python 3 standard library only).
-- **Runs every 5 hours in the cloud** via GitHub Actions (`.github/workflows/zoom-tracker.yml`).
+- **Runs every hour in the cloud** via GitHub Actions (`.github/workflows/zoom-tracker.yml`).
 - **Also runs locally** on macOS, Linux, or Windows (`track_zoom.py`).
 - **Detects both** any new tracking event **and** arrival in Anzoátegui (`BARCELONA`, `PUERTO LA CRUZ`, `LECHERIA`, `GUANTA`, `EL TIGRE`, `ANACO`, `ANZOATEGUI`, etc.).
 
 ---
 
-## 1. GitHub Actions Setup (Cloud, Free, Every 5 Hours)
+## 1. GitHub Actions Setup (Cloud, Free, Hourly)
 
-Once this folder is pushed to a GitHub repository (private or public):
+Once this repository is on GitHub:
 
 1. **GitHub Issue alerts work automatically** (no secrets required):
    - When a new event appears, the workflow posts a comment (mentioning `@your-username`) on an open tracking issue.
@@ -37,30 +37,30 @@ Requires **Python 3.10+** (no `pip install` needed).
 python3 track_zoom.py
 ```
 
-### Keep running every 5 hours in a terminal (with desktop notifications)
+### Keep running every hour in a terminal (with desktop notifications)
 ```bash
-python3 track_zoom.py --watch --interval-hours 5 --desktop-notify
+python3 track_zoom.py --watch --desktop-notify
 ```
 
 With optional `ntfy.sh` phone push as well:
 ```bash
-python3 track_zoom.py --watch --interval-hours 5 --desktop-notify --ntfy-topic your-secret-topic
+python3 track_zoom.py --watch --desktop-notify --ntfy-topic your-secret-topic
 ```
 
 Only alert when it actually reaches Anzoátegui (skip intermediate Caracas scans):
 ```bash
-python3 track_zoom.py --watch --interval-hours 5 --desktop-notify --only-on-arrival
+python3 track_zoom.py --watch --desktop-notify --only-on-arrival
 ```
 
 ### Background schedule with `cron` (Linux / macOS)
 Run `crontab -e` and add (replace `/path/to/zoom-tracker`):
 ```cron
-0 */5 * * * cd /path/to/zoom-tracker && /usr/bin/python3 track_zoom.py --desktop-notify >> tracker.log 2>&1
+0 * * * * cd /path/to/zoom-tracker && /usr/bin/python3 track_zoom.py --desktop-notify >> tracker.log 2>&1
 ```
 
 ### Background schedule on Windows (Task Scheduler)
 1. Open **Task Scheduler → Create Basic Task**.
-2. Name it `ZOOM Laptop Tracker`, choose **Daily**, then in **Properties → Triggers → Edit**, check **Repeat task every: 5 hours** (indefinitely).
+2. Name it `ZOOM Laptop Tracker`, choose **Daily**, then in **Properties → Triggers → Edit**, check **Repeat task every: 1 hour** (indefinitely).
 3. Action: **Start a program**
    - Program: `python`
    - Arguments: `track_zoom.py --desktop-notify`
