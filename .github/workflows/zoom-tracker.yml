@@ -2,8 +2,8 @@ name: ZOOM Laptop Tracker (Anzoátegui)
 
 on:
   schedule:
-    # Runs every hour (UTC)
-    - cron: "0 * * * *"
+    # Runs every hour at :17 (off-peak minute to avoid GitHub Actions :00 queue drops)
+    - cron: "17 * * * *"
   workflow_dispatch:
     inputs:
       force_notify:

@@ -1,7 +1,7 @@
 {
   "guia": "1317051431",
-  "url": "https://casilleros.zoom.red/tracking-de-envios-personas/?nro-guia=1317051431&tipo-consulta=1",
-  "checked_at_utc": "2026-12-10T20:40:20Z",
+  "url": "https://casilleros.zoom.red/tracking-de-envios-personas/?nro-guia=1317051431&tipo-consulta=1&_=1797561689",
+  "checked_at_utc": "2026-12-18T02:41:30Z",
   "summary": {
     "N° DE GUÍA": "1317051431",
     "N° DE REFERENCIA": "420331929361289677070803272481",
@@ -12,6 +12,46 @@
     "TIPO DE ENVÍO": "MERCANCIA"
   },
   "events": [
+    {
+      "num": 14,
+      "fecha": "17/12/26",
+      "hora": "12:30",
+      "estatus": "EN TRANSITO A SU DESTINO",
+      "ubicacion": "CARACAS",
+      "oficina": "ZOOM CDO CATIA"
+    },
+    {
+      "num": 13,
+      "fecha": "17/12/26",
+      "hora": "11:48",
+      "estatus": "ENVIO EN VENEZUELA. ESPERANDO POR DESPACHO AL DESTINO FINAL",
+      "ubicacion": "CARACAS",
+      "oficina": "ZOOM CDO CATIA"
+    },
+    {
+      "num": 12,
+      "fecha": "15/12/26",
+      "hora": "10:55",
+      "estatus": "ENVIO EN TRANSITO INTERNACIONAL DEMORADO NO CONTROLADO",
+      "ubicacion": "CARACAS",
+      "oficina": "ZOOM LA URBINA"
+    },
+    {
+      "num": 11,
+      "fecha": "14/12/26",
+      "hora": "09:08",
+      "estatus": "ENVIO EN TRANSITO INTERNACIONAL DEMORADO NO CONTROLADO",
+      "ubicacion": "CARACAS",
+      "oficina": "ZOOM LA URBINA"
+    },
+    {
+      "num": 10,
+      "fecha": "11/12/26",
+      "hora": "16:24",
+      "estatus": "ENVIO EN TRANSITO INTERNACIONAL DEMORADO NO CONTROLADO",
+      "ubicacion": "CARACAS",
+      "oficina": "ZOOM LA URBINA"
+    },
     {
       "num": 9,
       "fecha": "08/12/26",
@@ -86,12 +126,12 @@
     }
   ],
   "latest_event": {
-    "num": 9,
-    "fecha": "08/12/26",
-    "hora": "16:11",
-    "estatus": "VALIJA LIBERADA DE ADUANA",
+    "num": 14,
+    "fecha": "17/12/26",
+    "hora": "12:30",
+    "estatus": "EN TRANSITO A SU DESTINO",
     "ubicacion": "CARACAS",
-    "oficina": "ZOOM LA URBINA"
+    "oficina": "ZOOM CDO CATIA"
   },
   "arrived_anzoategui": false,
   "arrived_events": []

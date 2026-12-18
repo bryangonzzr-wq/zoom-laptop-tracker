@@ -174,19 +174,29 @@ class ZoomTrackingParser(HTMLParser):
             )
 
 
-def build_tracking_url(guia: str, tipo_consulta: str = DEFAULT_TIPO_CONSULTA) -> str:
-    query = urllib.parse.urlencode({"nro-guia": guia, "tipo-consulta": tipo_consulta})
+def build_tracking_url(
+    guia: str,
+    tipo_consulta: str = DEFAULT_TIPO_CONSULTA,
+    cache_bust: int | None = None,
+) -> str:
+    params: dict[str, Any] = {"nro-guia": guia, "tipo-consulta": tipo_consulta}
+    if cache_bust is not None:
+        params["_"] = cache_bust
+    query = urllib.parse.urlencode(params)
     return f"{BASE_URL}?{query}"
 
 
 def fetch_tracking(guia: str, tipo_consulta: str = DEFAULT_TIPO_CONSULTA, timeout: int = 30) -> dict[str, Any]:
-    url = build_tracking_url(guia, tipo_consulta)
+    ts = int(time.time())
+    url = build_tracking_url(guia, tipo_consulta, cache_bust=ts)
     req = urllib.request.Request(
         url,
         headers={
             "User-Agent": USER_AGENT,
             "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
             "Accept-Language": "es-VE,es;q=0.9,en;q=0.8",
+            "Cache-Control": "no-cache, no-store, max-age=0",
+            "Pragma": "no-cache",
         },
     )
 
