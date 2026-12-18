@@ -1,7 +1,7 @@
 {
   "guia": "1317051431",
-  "url": "https://casilleros.zoom.red/tracking-de-envios-personas/?nro-guia=1317051431&tipo-consulta=1&_=1797587221",
-  "checked_at_utc": "2026-12-18T09:47:02Z",
+  "url": "https://casilleros.zoom.red/tracking-de-envios-personas/?nro-guia=1317051431&tipo-consulta=1&_=1797610825",
+  "checked_at_utc": "2026-12-18T16:20:27Z",
   "summary": {
     "N° DE GUÍA": "1317051431",
     "N° DE REFERENCIA": "420331929361289677070803272481",
@@ -13,10 +13,66 @@
   },
   "events": [
     {
+      "num": 23,
+      "fecha": "18/12/26",
+      "hora": "11:21",
+      "estatus": "ENTREGADO AL CLIENTE CASILLERO INTERNACIONAL - HORA: 11:21:33 a.m.",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 22,
+      "fecha": "18/12/26",
+      "hora": "10:14",
+      "estatus": "DISPONIBLE PARA EL RETIRO EN TAQUILLA",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 21,
+      "fecha": "18/12/26",
+      "hora": "09:37",
+      "estatus": "DISPONIBLE PARA EL RETIRO EN TAQUILLA",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 20,
+      "fecha": "18/12/26",
+      "hora": "09:32",
+      "estatus": "DISPONIBLE PARA EL RETIRO EN TAQUILLA",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 19,
+      "fecha": "18/12/26",
+      "hora": "09:32",
+      "estatus": "RECIBIDO EN LA TAQUILLA DESTINO",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 18,
+      "fecha": "18/12/26",
+      "hora": "09:32",
+      "estatus": "RECIBIDO EN LA TAQUILLA DESTINO",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 17,
+      "fecha": "18/12/26",
+      "hora": "09:32",
+      "estatus": "RECIBIDO EN LA TAQUILLA DESTINO",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
       "num": 16,
       "fecha": "18/12/26",
       "hora": "05:32",
-      "estatus": "DESPACHADO AL LUGAR DE ENTREGA",
+      "estatus": "PROCESADO EN LA SUCURSAL DE DESTINO",
       "ubicacion": "BARCELONA",
       "oficina": "ZOOM CDO BLA"
     },
@@ -24,7 +80,7 @@
       "num": 15,
       "fecha": "18/12/26",
       "hora": "05:32",
-      "estatus": "PROCESADO EN LA SUCURSAL DE DESTINO",
+      "estatus": "DESPACHADO AL LUGAR DE ENTREGA",
       "ubicacion": "BARCELONA",
       "oficina": "ZOOM CDO BLA"
     },
@@ -142,20 +198,76 @@
     }
   ],
   "latest_event": {
-    "num": 16,
+    "num": 23,
     "fecha": "18/12/26",
-    "hora": "05:32",
-    "estatus": "DESPACHADO AL LUGAR DE ENTREGA",
+    "hora": "11:21",
+    "estatus": "ENTREGADO AL CLIENTE CASILLERO INTERNACIONAL - HORA: 11:21:33 a.m.",
     "ubicacion": "BARCELONA",
-    "oficina": "ZOOM CDO BLA"
+    "oficina": "ZOOM BARCELONA"
   },
   "arrived_anzoategui": true,
   "arrived_events": [
     {
+      "num": 23,
+      "fecha": "18/12/26",
+      "hora": "11:21",
+      "estatus": "ENTREGADO AL CLIENTE CASILLERO INTERNACIONAL - HORA: 11:21:33 a.m.",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 22,
+      "fecha": "18/12/26",
+      "hora": "10:14",
+      "estatus": "DISPONIBLE PARA EL RETIRO EN TAQUILLA",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 21,
+      "fecha": "18/12/26",
+      "hora": "09:37",
+      "estatus": "DISPONIBLE PARA EL RETIRO EN TAQUILLA",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 20,
+      "fecha": "18/12/26",
+      "hora": "09:32",
+      "estatus": "DISPONIBLE PARA EL RETIRO EN TAQUILLA",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 19,
+      "fecha": "18/12/26",
+      "hora": "09:32",
+      "estatus": "RECIBIDO EN LA TAQUILLA DESTINO",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 18,
+      "fecha": "18/12/26",
+      "hora": "09:32",
+      "estatus": "RECIBIDO EN LA TAQUILLA DESTINO",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
+      "num": 17,
+      "fecha": "18/12/26",
+      "hora": "09:32",
+      "estatus": "RECIBIDO EN LA TAQUILLA DESTINO",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM BARCELONA"
+    },
+    {
       "num": 16,
       "fecha": "18/12/26",
       "hora": "05:32",
-      "estatus": "DESPACHADO AL LUGAR DE ENTREGA",
+      "estatus": "PROCESADO EN LA SUCURSAL DE DESTINO",
       "ubicacion": "BARCELONA",
       "oficina": "ZOOM CDO BLA"
     },
@@ -163,7 +275,7 @@
       "num": 15,
       "fecha": "18/12/26",
       "hora": "05:32",
-      "estatus": "PROCESADO EN LA SUCURSAL DE DESTINO",
+      "estatus": "DESPACHADO AL LUGAR DE ENTREGA",
       "ubicacion": "BARCELONA",
       "oficina": "ZOOM CDO BLA"
     }
