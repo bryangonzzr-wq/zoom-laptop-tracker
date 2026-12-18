@@ -1,7 +1,7 @@
 {
   "guia": "1317051431",
-  "url": "https://casilleros.zoom.red/tracking-de-envios-personas/?nro-guia=1317051431&tipo-consulta=1&_=1797610825",
-  "checked_at_utc": "2026-12-18T16:20:27Z",
+  "url": "https://casilleros.zoom.red/tracking-de-envios-personas/?nro-guia=1317051431&tipo-consulta=1&_=1797628382",
+  "checked_at_utc": "2026-12-18T21:13:03Z",
   "summary": {
     "N° DE GUÍA": "1317051431",
     "N° DE REFERENCIA": "420331929361289677070803272481",
@@ -48,7 +48,7 @@
       "num": 19,
       "fecha": "18/12/26",
       "hora": "09:32",
-      "estatus": "RECIBIDO EN LA TAQUILLA DESTINO",
+      "estatus": "RECIBIDO EN LA TAQUILLA DESTINO. RECEPTOR DE OFICINA:",
       "ubicacion": "BARCELONA",
       "oficina": "ZOOM BARCELONA"
     },
@@ -243,7 +243,7 @@
       "num": 19,
       "fecha": "18/12/26",
       "hora": "09:32",
-      "estatus": "RECIBIDO EN LA TAQUILLA DESTINO",
+      "estatus": "RECIBIDO EN LA TAQUILLA DESTINO. RECEPTOR DE OFICINA:",
       "ubicacion": "BARCELONA",
       "oficina": "ZOOM BARCELONA"
     },
