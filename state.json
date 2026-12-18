@@ -1,7 +1,7 @@
 {
   "guia": "1317051431",
-  "url": "https://casilleros.zoom.red/tracking-de-envios-personas/?nro-guia=1317051431&tipo-consulta=1&_=1797561689",
-  "checked_at_utc": "2026-12-18T02:41:30Z",
+  "url": "https://casilleros.zoom.red/tracking-de-envios-personas/?nro-guia=1317051431&tipo-consulta=1&_=1797587221",
+  "checked_at_utc": "2026-12-18T09:47:02Z",
   "summary": {
     "N° DE GUÍA": "1317051431",
     "N° DE REFERENCIA": "420331929361289677070803272481",
@@ -12,6 +12,22 @@
     "TIPO DE ENVÍO": "MERCANCIA"
   },
   "events": [
+    {
+      "num": 16,
+      "fecha": "18/12/26",
+      "hora": "05:32",
+      "estatus": "DESPACHADO AL LUGAR DE ENTREGA",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM CDO BLA"
+    },
+    {
+      "num": 15,
+      "fecha": "18/12/26",
+      "hora": "05:32",
+      "estatus": "PROCESADO EN LA SUCURSAL DE DESTINO",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM CDO BLA"
+    },
     {
       "num": 14,
       "fecha": "17/12/26",
@@ -126,13 +142,30 @@
     }
   ],
   "latest_event": {
-    "num": 14,
-    "fecha": "17/12/26",
-    "hora": "12:30",
-    "estatus": "EN TRANSITO A SU DESTINO",
-    "ubicacion": "CARACAS",
-    "oficina": "ZOOM CDO CATIA"
+    "num": 16,
+    "fecha": "18/12/26",
+    "hora": "05:32",
+    "estatus": "DESPACHADO AL LUGAR DE ENTREGA",
+    "ubicacion": "BARCELONA",
+    "oficina": "ZOOM CDO BLA"
   },
-  "arrived_anzoategui": false,
-  "arrived_events": []
+  "arrived_anzoategui": true,
+  "arrived_events": [
+    {
+      "num": 16,
+      "fecha": "18/12/26",
+      "hora": "05:32",
+      "estatus": "DESPACHADO AL LUGAR DE ENTREGA",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM CDO BLA"
+    },
+    {
+      "num": 15,
+      "fecha": "18/12/26",
+      "hora": "05:32",
+      "estatus": "PROCESADO EN LA SUCURSAL DE DESTINO",
+      "ubicacion": "BARCELONA",
+      "oficina": "ZOOM CDO BLA"
+    }
+  ]
 }
